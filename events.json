@@ -1,0 +1,20 @@
+[
+  {
+    "name": "microsoft/vscode",
+    "description": "Visual Studio Code",
+    "url": "https://github.com/microsoft/vscode",
+    "starredAt": "2024-03-15"
+  },
+  {
+    "name": "facebook/react",
+    "description": "The library for web and native user interfaces",
+    "url": "https://github.com/facebook/react",
+    "starredAt": "2024-02-08"
+  },
+  {
+    "name": "torvalds/linux",
+    "description": "Linux kernel source tree",
+    "url": "https://github.com/torvalds/linux",
+    "starredAt": "2024-01-21"
+  }
+]
